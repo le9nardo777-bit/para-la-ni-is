@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Niñis 💐</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fff0f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+
+    .flowers {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      animation: aparecer 2s ease-in-out forwards;
+      opacity: 0;
+    }
+
+    .flower {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: pink;
+      box-shadow: 0 0 15px rgba(255, 192, 203, 0.7);
+      animation: flotar 4s ease-in-out infinite;
+      position: relative;
+    }
+
+    .flower.white {
+      background: white;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+    }
+
+    .flower::after {
+      content: "";
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 5px;
+      height: 40px;
+      background: green;
+      border-radius: 2px;
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    @keyframes aparecer {
+      to { opacity: 1; }
+    }
+
+    .mensaje {
+      margin-top: 30px;
+      font-size: 1.5rem;
+      color: #cc3366;
+      text-align: center;
+      max-width: 90%;
+      animation: aparecer 3s ease-in-out forwards;
+      opacity: 0;
+    }
+
+    .mensaje span {
+      display: block;
+      font-size: 1.2rem;
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="flowers">
+    <div class="flower"></div>
+    <div class="flower white"></div>
+    <div class="flower"></div>
+    <div class="flower white"></div>
+    <div class="flower"></div>
+    <div class="flower white"></div>
+    <div class="flower"></div>
+    <div class="flower white"></div>
+  </div>
+
+  <div class="mensaje">
+    Te quiero mucho niñis 💖  
+    <span>(no eres mi novia pero no serás espectadora)</span>
+  </div>
+</body>
+</html>
